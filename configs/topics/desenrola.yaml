@@ -1,0 +1,28 @@
+name: desenrola
+description: Programa do governo federal para renegociacao de dividas (Desenrola Brasil)
+canonical: "Desenrola Brasil"
+
+# Variacoes diretas do nome - regex com word boundary
+variations:
+  - "desenrola brasil"
+  - "desenrola familias"
+  - "desenrola familia"
+  - "programa desenrola"
+  - "programa desenrola brasil"
+  - "programa do desenrola"
+  - "desenrola"
+
+# Conceitos relacionados - frases mais soltas (regex sem word boundary)
+related_concepts:
+  - "programa do governo para quitar"
+  - "programa do governo para pagar divida"
+  - "programa federal para quitar"
+  - "renegociacao do governo"
+  - "renegociacao governo federal"
+  - "limpar nome programa governo"
+  - "quitar divida governo"
+  - "programa para limpar nome governo"
+
+# Palavras-chave para fallback - regex com word boundary + sufixo
+keywords:
+  - desenrola

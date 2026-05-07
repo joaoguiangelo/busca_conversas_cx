@@ -1,0 +1,16 @@
+# MongoDB
+pymongo>=4.14.0
+dnspython>=2.0.0
+certifi>=2024.0.0
+
+# Config
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
+# Análise
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# NLP
+rapidfuzz>=3.0.0
+sentence-transformers>=2.2.0
